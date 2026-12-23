@@ -1,4 +1,4 @@
-# Himanshu Thakur - Portfolio Website | CI/CD Pipeline
+# STUDENT MANAGEMENT SYSTEM | AWS EC2 + RDS
 
 **Live Website:** http://44.210.53.58/index.php
 
