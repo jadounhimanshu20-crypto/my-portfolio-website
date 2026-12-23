@@ -1,5 +1,7 @@
 # Himanshu Thakur - Portfolio Website | CI/CD Pipeline
 
+**Live Website:** http://44.210.53.58/index.php
+
 A professional portfolio website deployed using a fully automated End-to-End CI/CD Pipeline.
 
 ## Tech Stack
