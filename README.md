@@ -2,7 +2,7 @@
 
 **Live Website:** http://44.210.53.58/index.php
 
-A professional portfolio website deployed using a fully automated End-to-End CI/CD Pipeline.
+A Student Management System deployed on AWS EC2 with RDS MySQL, Nginx and Elastic IP.
 
 ## Tech Stack
 - Jenkins - CI/CD Automation
