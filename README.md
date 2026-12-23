@@ -1,8 +1,8 @@
-# STUDENT MANAGEMENT SYSTEM | AWS EC2 + RDS
+# Himanshu Thakur - Portfolio Website | CI/CD Pipeline
 
 **Live Website:** http://44.210.53.58/index.php
 
-A Student Management System deployed on AWS EC2 with RDS MySQL, Nginx and Elastic IP.
+A professional portfolio website deployed using a fully automated End-to-End CI/CD Pipeline.
 
 ## Tech Stack
 - Jenkins - CI/CD Automation
