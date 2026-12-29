@@ -1,4 +1,4 @@
-# Himanshu Thakur - Portfolio Website | CI/CD Pipeline
+# Himanshu Jadoun - Portfolio Website | CI/CD Pipeline
 
 **Live Website:** http://44.210.53.58/index.php
 
